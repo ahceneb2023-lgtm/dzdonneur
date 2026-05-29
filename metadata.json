@@ -1,0 +1,6 @@
+{
+  "name": "Algérie Don de Sang",
+  "description": "Plateforme d'entraide pour le don de sang en Algérie. Permet de trouver des donneurs volontaires par Wilaya et par groupe sanguin, de s'enregistrer comme donneur et de répondre aux appels urgents.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
